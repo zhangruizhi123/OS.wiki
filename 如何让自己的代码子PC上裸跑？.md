@@ -13,4 +13,4 @@
    第四：运行
       ![](https://github.com/zhangruizhi123/IMGB/blob/master/run.jpg)
    不是道你是否看到效果，将安装的文件系统挂载到window文件系统下会发现文件系统中有一个kernel.bin文件，而界面上显示的就是该文件运行的结果，并且该文件就是linux通用的执行文件结构ELF文件。
-  [项目源码](https://github.com/zhangruizhi123/OS) 由于最近才刚刚开始，很多地方还不完善。
+  **_[项目源码](https://github.com/zhangruizhi123/OS) 由于最近才刚刚开始，很多地方还不完善。
